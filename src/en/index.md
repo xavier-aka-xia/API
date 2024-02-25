@@ -1,1 +1,1 @@
-# SkyPay Third Payment Document
+# SkyPay Third Party Payment Interface Documentation

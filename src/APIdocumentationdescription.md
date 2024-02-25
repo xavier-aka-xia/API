@@ -8,7 +8,7 @@
 <font color=red>
 {<br>
   &ensp;&ensp;&ensp;&ensp;"userName"&ensp;:&ensp;"services@skybridge.com",<br>
-  &ensp;&ensp;&ensp;&ensp;"action"&ensp;:&ensp;"payoutInruiry",<br>
+  &ensp;&ensp;&ensp;&ensp;"action"&ensp;:&ensp;"payoutInquiry",<br>
   &ensp;&ensp;&ensp;&ensp;"authentication"&ensp;:&ensp;"E7735A85-D825-4832-A9F3-4B00CE038BB4",<br>
   &ensp;&ensp;&ensp;&ensp;"controlNumber"&ensp;:&ensp;"SKY99000000001"<br>
   }

@@ -1,16 +1,15 @@
-# 版本  -    当前版本 ： 1.37
+# 版本  -    当前版本 ： 1.36
 _________________
 ### 本文档包含Skypay专有的信息，未经本公司明确书面许可，不得复制、披露或全部或部分使用。
 _________________
  
 | <img width=30/>版本     | 出版日 |说明 |出版人|
 | ------ | :-----------: | -------------------------------------------|-----     |   
-| 1.37     |   2024/1/31     |添加 4.8 余额互转（balanceTransfer）|Wayne.Wang|
-| 1.36     |   2023/12/15    |添加 5.充值、提现、查询接口。<br>添加 5.1通知接口-充值结算提现financeNotification。<br>添加 5.2查詢接口充值结算提现(notificationInquiry)。<br>删除EGcsh<br>删除LBC Express|Wayne.Wang|
+| 1.36     |   2023/12/15    |添加 5.充值、提现、查询接口。<br>添加 5.1通知接口-充值结算提现financeNotification。<br>添加 5.2查詢接口充值结算提现(notificationInquiry)。<br>添加Cebuana huillier放款渠道。<br>删除EGcsh<br>删除LBC Express|Wayne.Wang|
 | 1.35     |   2023/5/11     |添加 4.6 getReportPayout/(Collection)。|Wayne.Wang|
 | 1.33     |   2021/01/26    |添加 Withdraw Channel:LBC,EGcash。|Abel|
 | 1.32     |   2020/11/19    |添加 WithdrawChannel E-wallet:Paymaya,GrabPay,OmniPay。|Abel|
-| 1.31     |   2020/09/29    |添加 3.1推送线上支付交易(payoutQueue)修改后只允许电子电子和银行交易。<br>添加 3.4 payoutQueueV2。<br>添加 3.4.1 Generate QRCode。<br>添加 3.5 amendTransactionV2。<br>添加3.2 payoutQueuePayout添加 ml referenceNumber。|Denny Pujo|
+| 1.31     |   2020/09/29    |添加 3.1推送线上支付交易(payoutQueue)修改后只允许电子钱包和银行交易。<br>添加 3.4 payoutQueueV2。<br>添加 3.4.1 Generate QRCode。<br>添加 3.5 amendTransactionV2。<br>添加3.2 payoutQueuePayout添加 ml referenceNumber。|Denny Pujo|
 | 1.30     |   2020/08/28    |删除 3.4 payoutQueueV2。<br>删除 3.4.1 Generate QRCode。<br>删除 3.5 amendTransactionV2。|Denny Pujo|
 | 1.29     |   2020/02/24    |添加 4.3.1 Generate QR Code。|Denny Pujo|
 | 1.27     |   2019/10/21    |添加 7-11 Generate Barcode。|Denny Pujo|

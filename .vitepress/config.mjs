@@ -1,8 +1,10 @@
 import { defineConfig } from "vitepress";
 
 export default defineConfig({
+  base: '/v1.36/',
   title: "SKYPAY",
   description: "A VitePress Site",
+  appearance:false,
   locales: {
     root: {
       lang: "zh-CN",
@@ -14,7 +16,7 @@ export default defineConfig({
       label: "English",
       selectText: "English",
       themeConfig: {
-        nav: [{ text: "Home", link: "/en/index" }],
+        nav: [{ text: "Home", link: "/en/Version1" }],
         docFooter: {
           prev: "previous page",
           next: "next page",
@@ -40,11 +42,11 @@ export default defineConfig({
                 items: [
                   {
                     text: "3.1 payoutQueue (Bank/Wallet)",
-                    link: "/en/onlinepayment/payoutQueue",
+                    link: "/en/3onlinepayment/payoutQueue",
                   },
                   {
                     text: "3.2 payoutQueuePayout (CallBack)",
-                    link: "/en/onlinepayment/payoutQueuePayout",
+                    link: "/en/3onlinepayment/payoutQueuePayout",
                   },
                 ],
               },
@@ -58,15 +60,15 @@ export default defineConfig({
                 items: [
                   {
                     text: "4.1 payoutQueueV2 <br>(Remit Store)",
-                    link: "/en/onlinepayment/payoutQueueV2",
+                    link: "/en/4Offlinepayment/payoutQueueV2",
                   },
                   {
                     text: "4.2 cancelPayout",
-                    link: "/en/onlinepayment/cancelPayout",
+                    link: "/en/4Offlinepayment/cancelPayout",
                   },
                   {
                     text: "4.3 amendTransactionV2",
-                    link: "/en/onlinepayment/amendTransactionV2",
+                    link: "/en/4Offlinepayment/amendTransactionV2",
                   },
                 ],
               },
@@ -81,11 +83,11 @@ export default defineConfig({
                     items: [
                       {
                         text: "5.1 payoutInquiry",
-                        link: "/en/Offlinepayment/PayoutInquiry",
+                        link: "/en/5OfflinepaymentSync/PayoutInquiry",
                       },
                       {
                         text: "5.2 payoutPayout",
-                        link: "/en/Offlinepayment/PayoutPayout",
+                        link: "/en/5OfflinepaymentSync/PayoutPayout",
                       },
                     ],
                   },
@@ -102,15 +104,15 @@ export default defineConfig({
                 items: [
                   {
                     text: "6.1 collectionInquiry",
-                    link: "/en/Offlinepayment/CollectionInquiry",
+                    link: "/en/6Collection/CollectionInquiry",
                   },
                   {
                     text: "6.2 generate711Barcode",
-                    link: "/en/Offlinepayment/Generate711Barcode",
+                    link: "/en/6Collection/Generate711Barcode",
                   },
                   {
                     text: "6.3 collectionCollect",
-                    link: "/en/Offlinepayment/collectionCollect",
+                    link: "/en/6Collection/collectionCollect",
                   },
                 ],
               },
@@ -127,20 +129,16 @@ export default defineConfig({
                     items: [
                       {
                         text: "7.1 payoutQueryStatus",
-                        link: "/en/Offlinepayment/payoutQueryStatus",
+                        link: "/en/7Inquiry/payoutQueryStatus",
                       },
                       {
-                        text: "7.2getRepoertPayout/getRerpotCollection",
-                        link: "/en/Offlinepayment/getReportPayout",
+                        text: "7.2getReportPayout/getReportCollection",
+                        link: "/en/7Inquiry/getReportPayout",
                       },
                       {
                         text: "7.3 balanceQuery",
-                        link: "/en/Offlinepayment/balanceQuery",
-                      },
-                      {
-                        text: "7.4 balanceTransfer",
-                        link: "/en/Offlinepayment/Balancetransfer",
-                      }
+                        link: "/en/7Inquiry/balanceQuery",
+                      }              
                     ],
 
               },
@@ -157,11 +155,11 @@ export default defineConfig({
                 items: [
                   {
                     text: "8.1 financeNotification",
-                    link: "/en/Rechargebalancewithdrawal/financeNotification",
+                    link: "/en/8finance/financeNotification",
                   },
                   {
                     text: "8.2 notificationInquiry",
-                    link: "/en/Rechargebalancewithdrawal/notificationInquiry",
+                    link: "/en/8finance/notificationInquiry",
                   },
                 ],
               },
@@ -176,11 +174,11 @@ export default defineConfig({
                 items: [
                   {
                     text: "9.1 Payout Tool ",
-                    link: "/en/testtools/Collectionverificationtool",
+                    link: "/en/9testtools/Collectionverificationtool",
                   },
                   {
                     text: "9.2 Collection Tool",
-                    link: "/en/testtools/Paymenttestingtools",
+                    link: "/en/9testtools/Paymenttestingtools",
                   },
                 ],
               },
@@ -194,27 +192,27 @@ export default defineConfig({
                 items: [
                   {
                     text: "10.1 getNationality",
-                    link: "/en/Obtainbasiccodelistinformation/getNationality",
+                    link: "/en/10basiccode/getNationality",
                   },
                   {
                     text: "10.2 getCivilStatus",
-                    link: "/en/Obtainbasiccodelistinformation/getCivilStatus",
+                    link: "/en/10basiccode/getCivilStatus",
                   },
                   {
                     text: "10.3 getIdentificationType",
-                    link: "/en/Obtainbasiccodelistinformation/getIdentificationType",
+                    link: "/en/10basiccode/getIdentificationType",
                   },
                   {
                     text: "10.4 getTownCity",
-                    link: "/en/Obtainbasiccodelistinformation/getTownCity",
+                    link: "/en/10basiccode/getTownCity",
                   },
                   {
                     text: "10.5 getProvince",
-                    link: "/en/Obtainbasiccodelistinformation/getProvince",
+                    link: "/en/10basiccode/getProvince",
                   },
                   {
                     text: "10.6 getBankCode",
-                    link: "/en/Obtainbasiccodelistinformation/getBankCode",
+                    link: "/en/10basiccode/getBankCode",
                   },
                 ],
               },
@@ -228,7 +226,7 @@ export default defineConfig({
                 items: [
                   {
                     text: "Error Code",
-                    link: "/en/Backpropagationmessagedefinition/Backpropagationmessagedefinition",
+                    link: "/en/11returncode/Backpropagationmessagedefinition",
                   },
                 ],
               },
@@ -244,7 +242,7 @@ export default defineConfig({
                     items: [
                       {
                         text: "Payout Channel Code",
-                        link: "/en/Paymentpipeline/Paymentpipeline",
+                        link: "/en/12merchantcode/Paymentpipeline",
                       },
                     ],
                   },
@@ -256,7 +254,7 @@ export default defineConfig({
                     items: [
                       {
                         text: "Collection Channel Code",
-                        link: "/en/Paymentpipeline/Paymentpipeline1",
+                        link: "/en/12merchantcode/Paymentpipeline1",
                       },
                     ],
                   },
@@ -273,7 +271,7 @@ export default defineConfig({
                 items: [
                   {
                     text: "Rnew Credentials",
-                    link: "/en/Changekeyprocess/Changekeyprocess",
+                    link: "/en/13Changekeyprocess/Changekeyprocess",
                   },
                 ],
               },
@@ -302,7 +300,7 @@ export default defineConfig({
       provider: "local",
     },
     
-    nav: [{ text: "Home", link: "/index" }],
+    nav: [{ text: "Home", link:  "/Version1" }],
     sidebar: [
       {
         text: "文档介绍",
@@ -322,11 +320,11 @@ export default defineConfig({
             items: [
               {
                 text: "3.1 推送交易 (银行、钱包)(payoutQueue)",
-                link: "/onlinepayment/payoutQueue",
+                link: "/3onlinepayment/payoutQueue",
               },
               {
                 text: "3.2 回调交易结果(payoutQueuePayout)",
-                link: "/onlinepayment/payoutQueuePayout",
+                link: "/3onlinepayment/payoutQueuePayout",
               },
             ],
           },
@@ -340,15 +338,15 @@ export default defineConfig({
             items: [
               {
                 text: "4.1 推送交易 (汇款店)(payoutQueueV2)",
-                link: "/onlinepayment/payoutQueueV2",
+                link: "/4Offlinepayment/payoutQueueV2",
               },
               {
                 text: "4.2 取消交易 <br>(cancelPayout)",
-                link: "/onlinepayment/cancelPayout",
+                link: "/4Offlinepayment/cancelPayout",
               },
               {
                 text: "4.3 修改交易(amendTransactionV2)",
-                link: "/onlinepayment/amendTransactionV2",
+                link: "/4Offlinepayment/amendTransactionV2",
               },
             ],
           },
@@ -363,11 +361,11 @@ export default defineConfig({
                     items: [
                       {
                         text: "5.1 支付验证<br>(payoutInquiry)",
-                        link: "/Offlinepayment/PayoutInquiry",
+                        link: "/5OfflinepaymentSync/PayoutInquiry",
                       },
                       {
                         text: "5.2 支付确认<br>(payoutPayout)",
-                        link: "/Offlinepayment/PayoutPayout",
+                        link: "/5OfflinepaymentSync/PayoutPayout",
                       },
                     ],
                   }
@@ -382,15 +380,15 @@ export default defineConfig({
             items: [
               {
                 text: "6.1 收款验证(collectionInquiry)",
-                link: "/Offlinepayment/CollectionInquiry",
+                link: "/6Collection/CollectionInquiry",
               },
               {
                 text: "6.2 7-11收款条码(generate711Barcode)",
-                link: "/Offlinepayment/Generate711Barcode",
+                link: "/6Collection/Generate711Barcode",
               },
               {
                 text: "6.3 收款确认(collectionCollect)",
-                link: "/Offlinepayment/collectionCollect",
+                link: "/6Collection/collectionCollect",
               },
             ],
           }
@@ -406,19 +404,15 @@ export default defineConfig({
                   items: [
                     {
                       text: "7.1 支付状态查询(payoutQueryStatus)",
-                      link: "/Offlinepayment/payoutQueryStatus",
+                      link: "/7Inquiry/payoutQueryStatus",
                     },
                     {
-                      text: "7.2 交易报表查询(getRepoertPayout/getRerpotCollection)",
-                      link: "/Offlinepayment/getReportPayout",
+                      text: "7.2 交易报表查询(7.2getReportPayout/getReportCollection)",
+                      link: "/7Inquiry/getReportPayout",
                     },
                     {
                       text: "7.3 余额查询<br>(balanceQuery)",
-                      link: "/Offlinepayment/balanceQuery",
-                    },
-                    {
-                      text: "7.4 余额互转(balanceTransfer)",
-                      link: "/Offlinepayment/Balancetransfer",
+                      link: "/7Inquiry/balanceQuery",
                     },
                   ],
                 }
@@ -434,11 +428,11 @@ export default defineConfig({
             items: [
               {
                 text: "8.1 通知接口(financeNotification)",
-                link: "/Rechargebalancewithdrawal/financeNotification",
+                link: "/8finance/financeNotification",
               },
               {
                 text: "8.2 查詢接口(notificationInquiry)",
-                link: "/Rechargebalancewithdrawal/notificationInquiry",
+                link: "/8finance/notificationInquiry",
               },
             ],
           }
@@ -452,11 +446,11 @@ export default defineConfig({
             items: [
               {
                 text: "9.1 支付测试工具",
-                link: "/testtools/Collectionverificationtool",
+                link: "/9testtools/Paymenttools",
               },
               {
                 text: "9.2 收款测试工具",
-                link: "/testtools/Paymenttestingtools",
+                link: "/9testtools/Collectiontools",
               },
             ],
           },
@@ -470,27 +464,27 @@ export default defineConfig({
             items: [
               {
                 text: "10.1 取得国别定义(getNationality)",
-                link: "/Obtainbasiccodelistinformation/getNationality",
+                link: "/10basiccode/getNationality",
               },
               {
                 text: "10.2 取得公民状态(getCivilStatus)",
-                link: "/Obtainbasiccodelistinformation/getCivilStatus",
+                link: "/10basiccode/getCivilStatus",
               },
               {
                 text: "10.3 取得身份验证类别(getIdentificationType)",
-                link: "/Obtainbasiccodelistinformation/getIdentificationType",
+                link: "/10basiccode/getIdentificationType",
               },
               {
                 text: "10.4 取得城巿代码(getTownCity)",
-                link: "/Obtainbasiccodelistinformation/getTownCity",
+                link: "/10basiccode/getTownCity",
               },
               {
                 text: "10.5 取得省份代码(getProvince)",
-                link: "/Obtainbasiccodelistinformation/getProvince",
+                link: "/10basiccode/getProvince",
               },
               {
                 text: "10.6 取得银行代码(getBankCode)",
-                link: "/Obtainbasiccodelistinformation/getBankCode",
+                link: "/10basiccode/getBankCode",
               },
             ],
           },
@@ -504,7 +498,7 @@ export default defineConfig({
             items: [
               {
                 text: "回传代码",
-                link: "/Backpropagationmessagedefinition/Backpropagationmessagedefinition",
+                link: "/11returncode/Backpropagationmessagedefinition",
               },
             ],
           },
@@ -520,7 +514,7 @@ export default defineConfig({
                 items: [
                   {
                     text: "支付渠道代码",
-                    link: "/Paymentpipeline/Paymentpipeline",
+                    link: "/12merchantcode/Paymentpipeline",
                   },
                 ],
               },
@@ -532,7 +526,7 @@ export default defineConfig({
                 items: [
                   {
                     text: "收款渠道代码",
-                    link: "/Paymentpipeline/Paymentpipeline1",
+                    link: "/12merchantcode/Paymentpipeline1",
                   },
                 ],
               },
@@ -549,7 +543,7 @@ export default defineConfig({
             items: [
               {
                 text: "更改密钥流程",
-                link: "/Changekeyprocess/Changekeyprocess",
+                link: "/13Changekeyprocess/Changekeyprocess",
               },
             ],
           },

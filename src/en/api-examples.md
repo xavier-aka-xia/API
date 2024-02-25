@@ -8,37 +8,36 @@ _________________
     - 1.Data encryption instructions
     - 2.Encryption Program Description
 - 3. Online Payment (Async mode)
-    - [3.1 payoutQueue (Bank/Wallet)](../en/onlinepayment/payoutQueue.md)
-    - [3.2 payoutQueuePayout (CallBack)](../en/onlinepayment/payoutQueuePayout.md).
+    - [3.1 payoutQueue (Bank/Wallet)](../en/3onlinepayment/payoutQueue.md)
+    - [3.2 payoutQueuePayout (CallBack)](../en/3onlinepayment/payoutQueuePayout.md).
 - 4. Offline Payment (Async mode)
-    - [4.1 payoutQueueV2 (Remit Store)](../en/onlinepayment/payoutQueueV2.md).
-    - [4.2 cancelPayout](../en/onlinepayment/cancelPayout.md).
-    - [4.3 amendTransactionV2](../en/onlinepayment/amendTransactionV2.md).
+    - [4.1 payoutQueueV2 (Remit Store)](../en/4Offlinepayment/payoutQueueV2.md).
+    - [4.2 cancelPayout](../en/4Offlinepayment/cancelPayout.md).
+    - [4.3 amendTransactionV2](../en/4Offlinepayment/amendTransactionV2.md).
 - 5. Offline Payment (Sync mode) 
-    - [5.1 payoutInquiry](../en/Offlinepayment/PayoutInquiry.md).
-	- [5.2 payoutPayout](../en/Offlinepayment/PayoutPayout.md).
+    - [5.1 payoutInquiry](../en/5OfflinepaymentSync/PayoutInquiry.md).
+	- [5.2 payoutPayout](../en/5OfflinepaymentSync/PayoutPayout.md).
 - 6. Collection (Sync mode)
-    - [6.3 CollectionInquiry](../en/Offlinepayment/CollectionInquiry.md).
-    - [6.2 generate711Barcode](../en/Offlinepayment/Generate711Barcode.md).
-    - [6.3 collectionCollect](../en/Offlinepayment/collectionCollect.md).
+    - [6.3 CollectionInquiry](../en/6Collection/CollectionInquiry.md).
+    - [6.2 generate711Barcode](../en/6Collection/Generate711Barcode.md).
+    - [6.3 collectionCollect](../en/6Collection/collectionCollect.md).
 - 7. Inquiry APIs
-    - [7.1 payoutQueryStatus](../en/Offlinepayment/payoutQueryStatus.md).
-    - [7.2 getRepoertPayout/getRerpotCollection](../en/Offlinepayment/getReportPayout.md).
-    - [7.3 balanceQuery](../en/Offlinepayment/balanceQuery.md).
-    - [7.4 balanceTransfer](../en/Offlinepayment/Balancetransfer.md).
+    - [7.1 payoutQueryStatus](../en/7Inquiry/payoutQueryStatus.md).
+    - [7.2 getRepoertPayout/getRerpotCollection](../en/7Inquiry/getReportPayout.md).
+    - [7.3 balanceQuery](../en/7Inquiry/balanceQuery.md).
 - 8. Finance APIs
-    - [8.1 financeNotification](../en/Rechargebalancewithdrawal/financeNotification.md).
-    - [8.2 notificationInquiry](../en/Rechargebalancewithdrawal/notificationInquiry.md).
+    - [8.1 financeNotification](../en/8finance/financeNotification.md).
+    - [8.2 notificationInquiry](../en/8finance/notificationInquiry.md).
 - 9. Test Tools
-    - [9.1 Payout Tool](../en/testtools/Collectionverificationtool.md).
-    - [9.2 Collection Tool](../en/testtools/Paymenttestingtools.md).
+    - [9.1 Payout Tool](../en/9testtools/Collectionverificationtool.md).
+    - [9.2 Collection Tool](../en/9testtools/Paymenttestingtools.md).
 - 10. Code Table
-    - [10.1 getNationality](../en/Obtainbasiccodelistinformation/getNationality.md).
-    - [10.2 getCivilStatus](../en/Obtainbasiccodelistinformation/getCivilStatus.md).
-    - [10.3 getIdentificationType](../en/Obtainbasiccodelistinformation/getIdentificationType.md).
-    - [10.4 getTownCity](../en/Obtainbasiccodelistinformation/getTownCity.md).
-    - [10.5 getProvince](../en/Obtainbasiccodelistinformation/getProvince.md).
-    - [10.6 getBankCode](../en/Obtainbasiccodelistinformation/getBankCode.md).
-- 11. [Error Code Table](../en/Backpropagationmessagedefinition/Backpropagationmessagedefinition.md).
-- 12. [Payout Channel Code](../en/Paymentpipeline/Paymentpipeline.md).  [Collection Channel Code](../en/Paymentpipeline/Paymentpipeline1.md).
-- 13. [Rnew Credentials](../en/Changekeyprocess/Changekeyprocess.md).
+    - [10.1 getNationality](../en/10basiccode/getNationality.md).
+    - [10.2 getCivilStatus](../en/10basiccode/getCivilStatus.md).
+    - [10.3 getIdentificationType](../en/10basiccode/getIdentificationType.md).
+    - [10.4 getTownCity](../en/10basiccode/getTownCity.md).
+    - [10.5 getProvince](../en/10basiccode/getProvince.md).
+    - [10.6 getBankCode](../en/10basiccode/getBankCode.md).
+- 11. [Error Code Table](../en/11returncode/Backpropagationmessagedefinition.md).
+- 12. [Payout Channel Code](../en/12merchantcode/Paymentpipeline.md).  [Collection Channel Code](../en/12merchantcode/Paymentpipeline1.md).
+- 13. [Rnew Credentials](../en/13Changekeyprocess/Changekeyprocess.md).

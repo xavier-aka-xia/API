@@ -1,1 +1,1 @@
-# <center>SkyPay第三支付文档</center>
+# <center>SkyPay第三方支付接口文档</center>
