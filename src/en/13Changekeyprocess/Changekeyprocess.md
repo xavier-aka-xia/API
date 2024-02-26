@@ -4,7 +4,7 @@
 
 ## 1. Purpose
 
-### <font color = red>&ensp;&ensp;&ensp;&ensp; Based on security principles, we have added an expiration date to the key and provided expiration intervals of 30, 60, and 90 days for you to choose from flexibly. Additionally, a notification email setting function has been added to remind you to update your key when it approaches expiration.</font>
+### <font color = red>&ensp;&ensp;&ensp;&ensp; Based on security principles, we have added an expiration date to the key and provided expiration intervals of 30, 60, 90 and 180 days for you to choose from flexibly. Additionally, a notification email setting function has been added to remind you to update your key when it approaches expiration.</font>
 
 ## 2. Operation process
 
