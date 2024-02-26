@@ -34,7 +34,7 @@
 
 ## (4) Set key expiration date
 
- - The third step is to set the key period. There are three options: 30 days, 60 days, and 90 days, which can be selected as needed.
+ - The third step is to set the key period. There are three options: 30 days, 60 days, 90 days, and 180 days,which can be selected as needed.
 
 ![Set key expiration date](/dateline.png)
 
