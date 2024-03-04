@@ -1,7 +1,7 @@
 import { defineConfig } from "vitepress";
 
 export default defineConfig({
-  base: '/v1.36/',
+   base: '/payment/v1.36/',
   title: "SKYPAY",
   description: "A VitePress Site",
   appearance:false,
