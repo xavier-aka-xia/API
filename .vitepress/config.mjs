@@ -1,7 +1,8 @@
 import { defineConfig } from "vitepress";
+import responsiveImages from "./plugins/responsive-images.mjs";
 
 export default defineConfig({
-   base: '/payment/v1.36/',
+  base: '/Portal/v2.75/',
   title: "SKYPAY",
   description: "A VitePress Site",
   appearance:false,
@@ -26,257 +27,276 @@ export default defineConfig({
             text: "Introduction",
             items: [
               { text: "Version", link: "/en/Version1" },
-              { text: "Table of contents", link: "/en/api-examples" },
-              { text: "Preface", link: "/en/preface" },
-              {
-                text: "Data Encryption",
-                link: "/en/APIdocumentationdescription",
-              },
+              
             ],
           },
           {
-            text: "3. Online Payment <br>(Async mode)",
+            text: "Introduction to Basic Functions",
             collapsed: true,
             items: [
               {
                 items: [
                   {
-                    text: "3.1 payoutQueue (Bank/Wallet)",
-                    link: "/en/3onlinepayment/payoutQueue",
+                    text: "Preface",
+                    link: "/en/1basic/one",
                   },
                   {
-                    text: "3.2 payoutQueuePayout (CallBack)",
-                    link: "/en/3onlinepayment/payoutQueuePayout",
+                    text: "Login and reset password",
+                    link: "/en/1basic/two",
+                  },
+                  {
+                    text: "Two-factor authentication",
+                    link: "/en/1basic/three",
+                  },
+                  {
+                    text: "Page Layout",
+                    link: "/en/1basic/four",
+                  },
+                  {
+                    text: "List of transactions",
+                    link: "/en/1basic/five",
+                  },
+                  {
+                    text: "Transaction Details",
+                    link: "/en/1basic/six",
+                  },
+                  {
+                    text: "Paging and exporting",
+                    link: "/en/1basic/seven",
                   },
                 ],
               },
             ],
           },
           {
-            text: "4. Offline Payment <br>(Async mode)",
+            text: "DASHBOARD",
             collapsed: true,
             items: [
-              {
-                items: [
-                  {
-                    text: "4.1 payoutQueueV2 <br>(Remit Store)",
-                    link: "/en/4Offlinepayment/payoutQueueV2",
-                  },
-                  {
-                    text: "4.2 cancelPayout",
-                    link: "/en/4Offlinepayment/cancelPayout",
-                  },
-                  {
-                    text: "4.3 amendTransactionV2",
-                    link: "/en/4Offlinepayment/amendTransactionV2",
-                  },
-                ],
-              },
-            ],
-          },
-              {
-                text: "5. Offline Payment <br>(Sync mode)",
-                collapsed: true,
-                items: [
-                  {
-                    
-                    items: [
-                      {
-                        text: "5.1 payoutInquiry",
-                        link: "/en/5OfflinepaymentSync/PayoutInquiry",
-                      },
-                      {
-                        text: "5.2 payoutPayout",
-                        link: "/en/5OfflinepaymentSync/PayoutPayout",
-                      },
-                    ],
-                  },
-                ],
-              },
-
-
-          {
-            text: "6.1 Collection interface (synchronous)",
-                collapsed: true,
-            items: [
-              {
+              
                 
-                items: [
                   {
-                    text: "6.1 collectionInquiry",
-                    link: "/en/6Collection/CollectionInquiry",
-                  },
-                  {
-                    text: "6.2 generate711Barcode",
-                    link: "/en/6Collection/Generate711Barcode",
-                  },
-                  {
-                    text: "6.3 collectionCollect",
-                    link: "/en/6Collection/collectionCollect",
+                    text: "DASHBOARD",
+                    link: "/en/2yibiao/one",
                   },
                 ],
               },
-            ],
-          },
-
-
-          {
-            text: "7. Inquiry APIs",
-            collapsed: true,
-            items: [
               {
-
-                    items: [
-                      {
-                        text: "7.1 payoutQueryStatus",
-                        link: "/en/7Inquiry/payoutQueryStatus",
-                      },
-                      {
-                        text: "7.2getReportPayout/getReportCollection",
-                        link: "/en/7Inquiry/getReportPayout",
-                      },
-                      {
-                        text: "7.3 balanceQuery",
-                        link: "/en/7Inquiry/balanceQuery",
-                      }              
-                    ],
-
-              },
-             
-            ],
-          },
-
-          {
-            text: "8. Finance APIs",
+                text: "WALLET",
                 collapsed: true,
-            items: [
-              {
-                
-                items: [
-                  {
-                    text: "8.1 financeNotification",
-                    link: "/en/8finance/financeNotification",
-                  },
-                  {
-                    text: "8.2 notificationInquiry",
-                    link: "/en/8finance/notificationInquiry",
-                  },
-                ],
+               items:[
+                {
+                  items: [
+                    {
+                      text: "Wallet",
+                      link: "/en/10wallet/one",
+                    },
+                    {
+                      text: "Deposits",
+                      link: "/en/10wallet/two",
+                    },
+                    {
+                      text: "Withdrawal",
+                      link: "/en/10wallet/three",
+                    },
+                    {
+                      text: "Settlement USD",
+                      link: "/en/10wallet/four",
+                    },
+                  ],
+                }
+               ]
               },
-            ],
-          },
-
-          {
-            text: "9. Test Tools",
-            collapsed: true,
-            items: [
-              {
-                items: [
-                  {
-                    text: "9.1 Payout Tool ",
-                    link: "/en/9testtools/Collectionverificationtool",
-                  },
-                  {
-                    text: "9.2 Collection Tool",
-                    link: "/en/9testtools/Paymenttestingtools",
-                  },
-                ],
-              },
-            ],
-          },
-          {
-            text: "10. Code Table",
-            collapsed: true,
-            items: [
-              {
-                items: [
-                  {
-                    text: "10.1 getNationality",
-                    link: "/en/10basiccode/getNationality",
-                  },
-                  {
-                    text: "10.2 getCivilStatus",
-                    link: "/en/10basiccode/getCivilStatus",
-                  },
-                  {
-                    text: "10.3 getIdentificationType",
-                    link: "/en/10basiccode/getIdentificationType",
-                  },
-                  {
-                    text: "10.4 getTownCity",
-                    link: "/en/10basiccode/getTownCity",
-                  },
-                  {
-                    text: "10.5 getProvince",
-                    link: "/en/10basiccode/getProvince",
-                  },
-                  {
-                    text: "10.6 getBankCode",
-                    link: "/en/10basiccode/getBankCode",
-                  },
-                ],
-              },
-            ],
-          },
-          {
-            text: "11. Error Code Table",
-            collapsed: true,
-            items: [
-              {
-                items: [
-                  {
-                    text: "Error Code",
-                    link: "/en/11returncode/Backpropagationmessagedefinition",
-                  },
-                ],
-              },
-            ],
-          },
-          {
-            text: "12. Channel Code table",
-            collapsed: true,
-            items: [
-              {
-                items: [
-                  {
-                    items: [
+                 {
+                    text: "Payment",
+                    collapsed: true,
+                    items:[
                       {
-                        text: "Payout Channel Code",
-                        link: "/en/12merchantcode/Paymentpipeline",
-                      },
-                    ],
+                        items: [
+                          {
+                            text: "Payout",
+                            link: "/en/3payment/one",
+                          },
+                          {
+                            text: "Collection",
+                            link: "/en/3payment/two",
+                          },
+                          // {
+                          //   text: "3.3Collection VA",
+                          //   link: "/en/3payment/three",
+                          // },
+                          {
+                            text: "Balance",
+                            link: "/en/3payment/four",
+                          },
+                          {
+                            text: "Deposits",
+                            link: "/en/3payment/five",
+                          },
+                          {
+                            text: "Settlements",
+                            link: "/en/3payment/six",
+                          },
+                          {
+                            text: "Tickets",
+                            link: "/en/3payment/seven",
+                          },
+                          {
+                            text: "Online Payment",
+                            link: "/en/3payment/eight",
+                          },
+                          // {
+                          //   text: "3.8 Sub Merchant",
+                          //   link: "/en/3payment/nine",
+                          // },
+                          {
+                            text: "Payroll",
+                            link: "/en/3payment/ten",
+                          },
+                          {
+                            text: "Payroll Upload",
+                            link: "/en/3payment/eleven",
+                          },
+                          {
+                            text: "QR Ph Generator",
+                            link: "/en/3payment/twelve",
+                          },
+                          {
+                            text: "QR Ph Management",
+                            link: "/en/3payment/thirteen",
+                          },
+                          {
+                            text: "Payment Links",
+                            link: "/en/3payment/fourteen",
+                          },
+                        ],
+                      }
+                    ]
                   },
-                ],
-              },
-              {
-                items: [
-                  {
-                    items: [
-                      {
-                        text: "Collection Channel Code",
-                        link: "/en/12merchantcode/Paymentpipeline1",
-                      },
-                    ],
-                  },
-                ],
-              },
-            ],
-          },
-
           {
-            text: "13. Rnew Credentials",
+            text: "RATE SCHEME",
             collapsed: true,
-            items: [
+            items:[
               {
                 items: [
                   {
-                    text: "Rnew Credentials",
-                    link: "/en/13Changekeyprocess/Changekeyprocess",
+                    text: "Report",
+                    link: "/en/4rate/one",
                   },
                 ],
-              },
-            ],
+              }
+            ]
           },
+                  {
+                    text: "SYSTEM",
+                    collapsed: true,
+                   items:[
+                    {
+                      items: [
+                        {
+                          text: "Access Key",
+                          link: "/en/5system/one",
+                        },
+                        {
+                          text: "Callback",
+                          link: "/en/5system/two",
+                        },
+                        {
+                          text: "Change CRED",
+                          link: "/en/5system/three",
+                        },
+                        {
+                          text: "Calendar",
+                          link: "/en/5system/four",
+                        },
+                        {
+                         text: "Settings",
+                         link: "/en/5system/five",
+                        },
+                      ],
+                    }
+                   ]
+                  },
+                  {
+                    text: "Payout Tools",
+                    collapsed: true,
+                   items:[
+                    {
+                      items: [
+                        {
+                          text: "Payout Tools",
+                          link: "/en/6tool/one",
+                        },
+                        {
+                          text: "Collection Tools",
+                          link: "/en/6tool/two",
+                        },
+                        {
+                          text: "Collection VA",
+                          link: "/en/6tool/three",
+                        },
+                      ],
+                    }
+                   ]
+                  },
+                  {
+                    text: "PAYROLL",
+                    collapsed: true,
+                   items:[
+                    {
+                      items: [
+                        {
+                          text: "Payroll Schedule",
+                          link: "/en/7payroll/one",
+                        },
+                        {
+                          text: "Payroll Transactions",
+                          link: "/en/7payroll/two",
+                        },
+                      ],
+                    }
+                   ]
+                  },
+                  {
+                    text: "SERVICE-FEE",
+                    collapsed: true,
+                   items:[
+                    {
+                      items: [
+                        {
+                          text: "Service Fee Summary",
+                          link: "/en/8sf/sf",
+                        },
+                        {
+                          text: "Service Fee Detail",
+                          link: "/en/8sf/sd",
+                        },
+                        {
+                          text: "Service Invoice Filling",
+                          link: "/en/8sf/if",
+                        },
+                      ],
+                    }
+                   ]
+                  },
+                  {
+                    text: "VIRTUAL-ACCOUNT",
+                    collapsed: true,
+                   items:[
+                    {
+                      items: [
+                        {
+                        text: "Collection",
+                        link: "/en/9va/one",
+                      },
+                        {
+                          text: "Sub Merchant",
+                          link: "/en/9va/two",
+                        },
+                       
+                      ],
+                    }
+                   ]
+                  },
         ],
       },
     },
@@ -287,6 +307,11 @@ export default defineConfig({
   // 打包后的代码目录
   outDir: "./dist",
   link: "/",
+  markdown: {
+    config(md) {
+      md.use(responsiveImages);
+    },
+  },
   themeConfig: {
     
     docFooter: {
@@ -306,249 +331,277 @@ export default defineConfig({
         text: "文档介绍",
         items: [
           { text: "版本", link: "/Version1" },
-          { text: "目录", link: "/api-examples" },
-          { text: "前言", link: "/preface" },
-          { text: "数据加密", link: "/APIdocumentationdescription" },
+          
         ],
       },
 
       {
-        text: "3. 线上支付 (非同步)",
+        text: "基本功能介绍",
         collapsed: true,
         items: [
           {
             items: [
               {
-                text: "3.1 推送交易 (银行、钱包)(payoutQueue)",
-                link: "/3onlinepayment/payoutQueue",
+                text: "前言",
+                link: "/1basic/one",
               },
               {
-                text: "3.2 回调交易结果(payoutQueuePayout)",
-                link: "/3onlinepayment/payoutQueuePayout",
+                text: "登录与重置密码",
+                link: "/1basic/two",
+              },
+              {
+                text: "双重验证",
+                link: "/1basic/three",
+              },
+              {
+                text: "页面布局",
+                link: "/1basic/four",
+              },
+              {
+                text: "交易列表",
+                link: "/1basic/five",
+              },
+              {
+                text: "交易详情",
+                link: "/1basic/six",
+              },
+              {
+                text: "分页及导出",
+                link: "/1basic/seven",
               },
             ],
           },
         ],
       },
       {
-        text: "4. 线下支付 (非同步)",
+        text: "仪表盘",
         collapsed: true,
         items: [
-          {
-            items: [
+          
+            
               {
-                text: "4.1 推送交易 (汇款店)(payoutQueueV2)",
-                link: "/4Offlinepayment/payoutQueueV2",
-              },
-              {
-                text: "4.2 取消交易 <br>(cancelPayout)",
-                link: "/4Offlinepayment/cancelPayout",
-              },
-              {
-                text: "4.3 修改交易(amendTransactionV2)",
-                link: "/4Offlinepayment/amendTransactionV2",
+                text: "仪表盘",
+                link: "/2yibiao/one",
               },
             ],
           },
-        ],
-      },
-
-              {
-                text: "5. 线下支付 (同步)",
-                collapsed: true,
-                items:[
-                  {
-                    items: [
-                      {
-                        text: "5.1 支付验证<br>(payoutInquiry)",
-                        link: "/5OfflinepaymentSync/PayoutInquiry",
-                      },
-                      {
-                        text: "5.2 支付确认<br>(payoutPayout)",
-                        link: "/5OfflinepaymentSync/PayoutPayout",
-                      },
-                    ],
-                  }
-                ]
-              },
-
-      {
-        text: "6. 收款接口 (同步)",
-        collapsed: true,
-        items:[
           {
-            items: [
-              {
-                text: "6.1 收款验证(collectionInquiry)",
-                link: "/6Collection/CollectionInquiry",
-              },
-              {
-                text: "6.2 7-11收款条码(generate711Barcode)",
-                link: "/6Collection/Generate711Barcode",
-              },
-              {
-                text: "6.3 收款确认(collectionCollect)",
-                link: "/6Collection/collectionCollect",
-              },
-            ],
-          }
-        ]
-      },
-
-
-              {
-                text: "7. 查询功能",
+                text: "WALLET",
                 collapsed: true,
                items:[
                 {
                   items: [
                     {
-                      text: "7.1 支付状态查询(payoutQueryStatus)",
-                      link: "/7Inquiry/payoutQueryStatus",
+                      text: "钱包",
+                      link: "/10wallet/one",
                     },
                     {
-                      text: "7.2 交易报表查询(7.2getReportPayout/getReportCollection)",
-                      link: "/7Inquiry/getReportPayout",
+                      text: "充值",
+                      link: "/10wallet/two",
                     },
                     {
-                      text: "7.3 余额查询<br>(balanceQuery)",
-                      link: "/7Inquiry/balanceQuery",
+                      text: "提现",
+                      link: "/10wallet/three",
+                    },
+                    {
+                      text: "美元结算",
+                      link: "/10wallet/four",
                     },
                   ],
                 }
                ]
               },
-             
-
+             {
+                text: "支付管理",
+                collapsed: true,
+                items:[
+                  {
+                    items: [
+                      {
+                        text: "支付",
+                        link: "/3payment/one",
+                      },
+                      {
+                        text: "收款",
+                        link: "/3payment/two",
+                      },
+                      // {
+                      //   text: "3.3VA收款",
+                      //   link: "/3payment/three",
+                      // },
+                      {
+                        text: "余额",
+                        link: "/3payment/four",
+                      },
+                      {
+                        text: "存款",
+                        link: "/3payment/five",
+                      },
+                      {
+                        text: "结算",
+                        link: "/3payment/six",
+                      },
+                      {
+                        text: "单据",
+                        link: "/3payment/seven",
+                      },
+                      {
+                        text: "线上支付",
+                        link: "/3payment/eight",
+                      },
+                      // {
+                      //   text: "3.8子商户",
+                      //   link: "/3payment/nine",
+                      // },
+                      {
+                        text: "工资单",
+                        link: "/3payment/ten",
+                      },
+                      {
+                        text: "工资单上传",
+                        link: "/3payment/eleven",
+                      },
+                       {
+                            text: "QR Ph Generator",
+                            link: "/3payment/twelve",
+                          },
+                          {
+                            text: "QR Ph Management",
+                            link: "/3payment/thirteen",
+                          },
+                          {
+                            text: "Payment Links",
+                            link: "/3payment/fourteen",
+                          },
+                    ],
+                  }
+                ]
+              },
       {
-        text: "8. 财务功能",
+        text: "费率方案",
         collapsed: true,
         items:[
           {
             items: [
               {
-                text: "8.1 通知接口(financeNotification)",
-                link: "/8finance/financeNotification",
-              },
-              {
-                text: "8.2 查詢接口(notificationInquiry)",
-                link: "/8finance/notificationInquiry",
+                text: "费率报表",
+                link: "/4rate/one",
               },
             ],
           }
         ]
       },
-      {
-        text: "9. 测试工具",
-        collapsed: true,
-        items: [
-          {
-            items: [
               {
-                text: "9.1 支付测试工具",
-                link: "/9testtools/Paymenttools",
+                text: "系统",
+                collapsed: true,
+               items:[
+                {
+                  items: [
+                    {
+                      text: "金钥",
+                      link: "/5system/one",
+                    },
+                    {
+                      text: "回调",
+                      link: "/5system/two",
+                    },
+                    {
+                      text: "更改金钥",
+                      link: "/5system/three",
+                    },
+                    {
+                      text: "日历",
+                      link: "/5system/four",
+                    },
+                    {
+                      text: "设置",
+                      link: "/5system/five",
+                    },
+                  ],
+                }
+               ]
               },
               {
-                text: "9.2 收款测试工具",
-                link: "/9testtools/Collectiontools",
-              },
-            ],
-          },
-        ],
-      },
-      {
-        text: "10. 基本代码表",
-        collapsed: true,
-        items: [
-          {
-            items: [
-              {
-                text: "10.1 取得国别定义(getNationality)",
-                link: "/10basiccode/getNationality",
-              },
-              {
-                text: "10.2 取得公民状态(getCivilStatus)",
-                link: "/10basiccode/getCivilStatus",
-              },
-              {
-                text: "10.3 取得身份验证类别(getIdentificationType)",
-                link: "/10basiccode/getIdentificationType",
+                text: "测试工具",
+                collapsed: true,
+               items:[
+                {
+                  items: [
+                    {
+                      text: "放款",
+                      link: "/6tool/one",
+                    },
+                    {
+                      text: "收款",
+                      link: "/6tool/two",
+                    },
+                    {
+                      text: "VA收款",
+                      link: "/6tool/three",
+                    },
+                  ],
+                }
+               ]
               },
               {
-                text: "10.4 取得城巿代码(getTownCity)",
-                link: "/10basiccode/getTownCity",
+                text: "薪资代发",
+                collapsed: true,
+               items:[
+                {
+                  items: [
+                    {
+                      text: "代发申请",
+                      link: "/7payroll/one",
+                    },
+                    {
+                      text: "代发明细",
+                      link: "/7payroll/two",
+                    },
+                  ],
+                }
+               ]
               },
               {
-                text: "10.5 取得省份代码(getProvince)",
-                link: "/10basiccode/getProvince",
-              },
-              {
-                text: "10.6 取得银行代码(getBankCode)",
-                link: "/10basiccode/getBankCode",
-              },
-            ],
-          },
-        ],
-      },
-      {
-        text: "11. 返回代码表",
-        collapsed: true,
-        items: [
-          {
-            items: [
-              {
-                text: "回传代码",
-                link: "/11returncode/Backpropagationmessagedefinition",
-              },
-            ],
-          },
-        ],
-      },
-      {
-        text: "12.渠道代码",
-        collapsed: true,
-        items: [
-          {
-            items: [
-              {
-                items: [
-                  {
-                    text: "支付渠道代码",
-                    link: "/12merchantcode/Paymentpipeline",
+                    text: "SERVICE-FEE",
+                    collapsed: true,
+                   items:[
+                    {
+                      items: [
+                        {
+                          text: "Service Fee Summary",
+                          link: "/8sf/sf",
+                        },
+                        {
+                          text: "Service Fee Detail",
+                          link: "/8sf/sd",
+                        },
+                        {
+                          text: "Service Invoice Filling",
+                          link: "/8sf/if",
+                        },
+                      ],
+                    }
+                   ]
                   },
-                ],
-              },
-            ],
-          },
-          {
-            items: [
-              {
-                items: [
                   {
-                    text: "收款渠道代码",
-                    link: "/12merchantcode/Paymentpipeline1",
+                    text: "VIRTUAL-ACCOUNT",
+                    collapsed: true,
+                   items:[
+                    {
+                      items: [
+                        {
+                        text: "VA收款",
+                        link: "/9va/one",
+                      },
+                        {
+                          text: "子商户",
+                          link: "/9va/two",
+                        },
+                       
+                      ],
+                    }
+                   ]
                   },
-                ],
-              },
-            ],
-          },
-        ],
-      },
-
-      {
-        text: "13. 密钥更改",
-        collapsed: true,
-        items: [
-          {
-            items: [
-              {
-                text: "更改密钥流程",
-                link: "/13Changekeyprocess/Changekeyprocess",
-              },
-            ],
-          },
-        ],
-      },
     ],
   },
 });

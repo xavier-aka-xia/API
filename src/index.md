@@ -1,1 +1,1 @@
-# <center>SkyPay第三方支付接口文档</center>
+# <center>SkyPay后台管理手册</center>

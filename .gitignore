@@ -3,4 +3,6 @@ node_modules
 .vscode
 dist.zip
 .vitepress/cache
+src/public/r/
+.vitepress/image-manifest.json
 

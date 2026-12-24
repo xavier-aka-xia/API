@@ -1,0 +1,7 @@
+/* 确保放大弹窗在侧边栏、导航栏上方 */
+.medium-zoom-overlay {
+  z-index: 30;
+}
+.medium-zoom-image--opened {
+  z-index: 31;
+}

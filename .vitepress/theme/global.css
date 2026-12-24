@@ -8,3 +8,93 @@
     /* margin-right: 10px!important; */
     min-height:55px!important
 }
+/* 文件路径：.vitepress/styles/image-style.css */
+/* 自动作用于所有 PNG/JPG 图片（无需手动添加 class） */
+img[src$=".png"],
+img[src$=".jpg"] {
+  /* 基础装饰 */
+  border: 2px solid var(--img-border-color, var(--vp-c-brand)); /* 使用主题变量 */
+  border-radius: 8px;
+  padding: 12px;
+  background-color: var(--img-bg, var(--vp-c-bg-soft));
+  
+  /* 投影增强 */
+  box-shadow: 
+    0 2px 4px var(--img-shadow-1, rgba(0,0,0,0.1)),
+    0 6px 12px var(--img-shadow-2, rgba(0,0,0,0.08));
+  
+  /* 过渡动画 */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+  /* 响应式布局 */
+  max-width: min(90%, 880px);
+  margin: 1.2rem auto;
+  display: block;
+}
+
+/* 悬浮动效 */
+img[src$=".png"]:hover,
+img[src$=".jpg"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 4px 8px var(--img-shadow-hover-1, rgba(0,0,0,0.15)),
+    0 10px 20px var(--img-shadow-hover-2, rgba(0,0,0,0.12));
+}
+
+/* 暗色模式适配 */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --img-border-color: var(--vp-c-divider-dark-1); /* 使用框架变量 */
+    --img-bg: var(--vp-c-bg-alt);
+    --img-shadow-1: rgba(0,0,0,0.4);
+    --img-shadow-2: rgba(0,0,0,0.3);
+  }
+}
+
+/* 带标题的图片容器 */
+figure.image-container {
+  text-align: center;
+  margin: 2rem 0;
+  
+  figcaption {
+    color: var(--vp-c-text-2);
+    font-size: 0.9em;
+    margin-top: 0.8rem;
+    opacity: 0.9;
+  }
+}
+
+/* 代码截图专用样式 */
+img[src*="-code"] {
+  border-radius: 0;
+  background-color: var(--vp-code-block-bg);
+  border: 1px solid var(--vp-c-divider);
+}
+/* 放大模态框样式 */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  cursor: zoom-out;
+}
+
+.modal-image {
+  max-width: 90%;
+  max-height: 90vh;
+  border-radius: 4px;
+  animation: zoomIn 0.3s ease;
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+
