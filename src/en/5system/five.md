@@ -1,5 +1,8 @@
 # Settings
 ### This function is mainly used for customers to set their own trading restrictions according to their own needs.
+
+![5.5-1](/5.5-1.png)
+
  |Name|Description|
 |---|---|
 |Daily transaction count limit|To limit a single transaction account of total transaction count, you can input numbers 1 to 10, the maximum is 10. (Only for Bank and Wallet transaction)|

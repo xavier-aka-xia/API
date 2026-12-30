@@ -2,7 +2,7 @@ import { defineConfig } from "vitepress";
 import responsiveImages from "./plugins/responsive-images.mjs";
 
 export default defineConfig({
-  base: '/Portal/v2.75/',
+  base: '/Portal/v2.8/',
   title: "SKYPAY",
   description: "A VitePress Site",
   appearance:false,
@@ -273,6 +273,20 @@ export default defineConfig({
                         {
                           text: "Service Invoice Filling",
                           link: "/en/8sf/if",
+                        },
+                      ],
+                    }
+                   ]
+                  },
+                  {
+                    text: "CHANNEL",
+                    collapsed: true,
+                   items:[
+                    {
+                      items: [
+                        {
+                          text: "Disbursement Gateway Status",
+                          link: "/en/11cn/one",
                         },
                       ],
                     }
@@ -578,6 +592,20 @@ export default defineConfig({
                         {
                           text: "Service Invoice Filling",
                           link: "/8sf/if",
+                        },
+                      ],
+                    }
+                   ]
+                  },
+                  {
+                    text: "渠道",
+                    collapsed: true,
+                   items:[
+                    {
+                      items: [
+                        {
+                          text: "打款网关状态",
+                          link: "/11cn/one",
                         },
                       ],
                     }

@@ -1,10 +1,11 @@
-# Version - Current version :v2.75
+# Version - Current version :v2.8
 _____________
 ### This document contains information proprietary to Skypay and may not be reproduced, disclosed or used in whole or in part without the express written permission of the Company.
 _____________
 
 | Version     | Publication date | Description|Publisher|
 | ------ | :-----------: | -----------------------|-----|
+| 2.8     |   2026/12/23    |Added the "Disbursement Gateway Status" configuration|Xavier| 
 | 2.75     |   2026/12/23    |Added the "PesoNet account whitelist" configuration in the "Settings" function.|Xavier| 
 | 2.7     |   2026/10/12    |Add Wallet feature|Xavier| 
 | 2.6     |   2026/06/04    |Add Payment Links feature|Xavier|  
